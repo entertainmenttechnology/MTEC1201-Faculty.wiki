@@ -1,0 +1,5 @@
+<p xmlns:cc="http://creativecommons.org/ns#" >This repository and materials were originally created by Allison Berkoy, with contributions by MTEC faculty and others as noted, licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">CC BY-NC 4.0</a>.</p> 
+
+You are free to distribute, remix, adapt, and build upon these materials for noncommercial purposes only. Credit must be given to the original creator(s). See individual files for creator(s) and other attribution notes.  
+
+Development of MTEC 1201 Computer Programming for Interactive Media was originally supported by an Open Educational Resource (OER) Fellowship at New York City College of Technology, City University of New York. 
